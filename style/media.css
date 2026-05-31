@@ -1,0 +1,249 @@
+@media (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    display: grid;
+    gap: 0.75rem;
+    padding: 10px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "main-content main-content"
+      "header-l header-m"
+      "header-r header-r"
+      "card-up card-down"
+      "table table"
+      "expenses Account-Summary"
+      "payment Budget-overview"
+      "payment Budget-overview";
+  }
+
+  /*! aside  */
+  .aside {
+    display: none;
+  }
+
+  /*? maincontent */
+
+  .main-content {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+    border-radius: 18px;
+  }
+
+  .main-content .prand {
+    width: 45%;
+    gap: 10px;
+  }
+
+  aside .prand .logo,
+  .main-content .prand .logo {
+    width: 55px;
+    padding: 12px;
+  }
+
+  aside .prand .name h1,
+  .main-content .prand .name h1 {
+    font-size: 1.75rem;
+  }
+
+  .user {
+    width: 50%;
+    gap: 12px;
+  }
+
+  .diffi {
+    width: 160px;
+    gap: 12px;
+    padding: 8px;
+  }
+
+  .notification {
+    width: auto;
+    gap: 8px;
+  }
+
+  .mag {
+    width: 36px;
+    height: 36px;
+  }
+
+  .header-l {
+    grid-area: header-l;
+  }
+
+  .header-m {
+    grid-area: header-m;
+  }
+
+  .header-r {
+    grid-area: header-r;
+  }
+  /** header  */
+  .header-l,
+  .header-m,
+  .header-r {
+    padding: 20px;
+    margin: 8px;
+    border-radius: 16px;
+  }
+
+  .container .header-l .sales,
+  .container .header-m .sales,
+  .container .header-r .sales {
+    font-size: clamp(20px, 3vw, 32px);
+    line-height: 1.2;
+  }
+
+  .header-r {
+    margin: 4px 8px;
+  }
+
+  .card-up {
+    grid-area: card-up;
+  }
+
+  .card-down {
+    grid-area: card-down;
+  }
+
+  .card-up,
+  .card-down {
+    padding: 18px;
+    margin: 8px;
+    border-radius: 16px;
+  }
+
+  .card-down .end {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    justify-items: center;
+  }
+
+  .card-down .end div {
+    width: 100%;
+    margin: 0;
+  }
+
+  .table {
+    grid-area: table;
+    padding: 18px;
+    margin: 8px;
+    border-radius: 16px;
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 700px;
+    width: 100%;
+  }
+
+  td,
+  th {
+    padding: 12px 10px;
+  }
+
+  .expenses {
+    grid-area: expenses;
+    padding: 18px;
+    margin: 8px;
+    border-radius: 16px;
+  }
+
+  .expenses .graph {
+    gap: 18px;
+  }
+
+  .space {
+    height: 30px;
+  }
+
+  .Account-Summary {
+    grid-area: Account-Summary;
+    padding: 18px;
+    margin: 8px;
+    border-radius: 16px;
+  }
+
+  .Budget-overview {
+    grid-area: Budget-overview;
+    padding: 18px;
+    margin: 8px;
+    border-radius: 16px;
+  }
+
+  .Budget-overview .body .two .up .left,
+  .Budget-overview .body .three .up .left,
+  .Budget-overview .body .four .up .left,
+  .Budget-overview .body .five .up .left {
+    width: 35%;
+  }
+
+  .payment {
+    grid-area: payment;
+    padding: 18px;
+    margin: 8px;
+    border-radius: 16px;
+  }
+
+  .payment .blue-one,
+  .payment .red-one,
+  .payment .blue-two {
+    display: block;
+    width: 100%;
+    margin-left: 10px;
+    margin-bottom: 15px;
+  }
+
+  .payment .blue-one {
+    margin-left: 0;
+  }
+
+  /* ===== General Card Padding ===== */
+  .card-up,
+  .card-down,
+  .table,
+  .expenses,
+  .Account-Summary,
+  .Budget-overview,
+  .payment,
+  .header-l,
+  .header-m,
+  .header-r {
+    margin: 8px;
+  }
+}
+
+/*==========================================
+            !mobile
+==========================================*/
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "aside"
+      "main-content"
+      "header-l"
+      "header-m"
+      "header-r"
+      "card-up"
+      "table"
+      "card-down"
+      "Budget-overview"
+      "expenses"
+      "Account-Summary"
+      "payment";
+  }
+
+  .container > * {
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  /* ========================================
+   ? aside
+======================================== */
+  .aside {
+    display: none;
+  }
+}
